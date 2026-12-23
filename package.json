@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "devDependencies": {
-    "custom-react-scripts": "0.0.23",
+    "custom-react-scripts": "0.2.2",
     "nodemon": "^1.19.1"
   },
   "proxy": "http://localhost:3000",
